@@ -1,0 +1,11 @@
+.extra-btn{
+    display: none;
+}
+
+ul {
+    border: none !important;   /* kills the line */
+    outline: none !important;  /* in case it's outline */
+    list-style: none;          /* removes bullets */
+    padding: 0;                /* avoids extra space */
+    margin: 0;
+}
